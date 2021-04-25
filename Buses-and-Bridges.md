@@ -2,6 +2,7 @@
 
 ## Advanced eXtensible Interface (AXI) Bridge
 
-El HPS tiene los siguientes puentes:
+
+The HPS has the following bridges:
 * HPS-FPGA Bridge.
 * Lightweight HPS-FPGA Bridge.

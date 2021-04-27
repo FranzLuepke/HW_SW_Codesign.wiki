@@ -6,4 +6,5 @@ Cyclone V.
 
 ## Hard Processor System (HPS)
 
-ARM Cortex
+ARM Cortex A9.
+

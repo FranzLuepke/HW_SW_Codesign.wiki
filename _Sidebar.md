@@ -1,4 +1,5 @@
 * [Home](https://github.com/FranzLuepke/HW_SW_Codesign/wiki)
+* [Prerequisites](https://github.com/FranzLuepke/HW_SW_Codesign/wiki/Prerequisites#prerequisites)
 * [Key Concepts](https://github.com/FranzLuepke/HW_SW_Codesign/wiki/Key-Concepts)
     * [Hardware Software Codesign](https://github.com/FranzLuepke/HW_SW_Codesign/wiki/Hardware-Software-Codesign)
     * [DE0 Nano SoC](https://github.com/FranzLuepke/HW_SW_Codesign/wiki/DE0-Nano-SoC)
@@ -9,3 +10,4 @@
 * [Methodology](https://github.com/FranzLuepke/HW_SW_Codesign/wiki/Methodology)
     * [Ambient Configuration](https://github.com/FranzLuepke/HW_SW_Codesign/wiki/Ambient-Configuration)
     * [New IP components](https://github.com/FranzLuepke/HW_SW_Codesign/wiki/New-IP-components)
+    * [Driver Creation (Kernel Space)](https://github.com/FranzLuepke/HW_SW_Codesign/wiki/Driver-Creation-(Kernel-Space))

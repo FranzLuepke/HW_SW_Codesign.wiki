@@ -1,5 +1,7 @@
 # Device Tree
 
+The device tree is a data structure that describes the hardware components of a system in order for the operating system's kernel to get to know, use and manage them. Among this includes the CPUs, memories, buses and peripherals.
+
 ## Device Tree Generation
 
 * Go to SoC EDS installation folder:
